@@ -1,29 +1,17 @@
 Welcome to the CTBot wiki!
-here you can see everything about **CTbot**
+Here is where you can learn everything about **CTBot**.
 
-_Prefix_ for **CTbot** is `ct!`
+_Prefix_ for **CTbot** is `ct!`.
 
-# commands
-
-* `ct!help` shows you a help list
-unlock - unlocks the server
-
-* `ct!lockdown` locks the server
-
-* `ct!unban` Unban a user from the server/guild.
-
-* `ct!unmute` Unmute a user.
-
-* `ct!kick` Kick a user from the server/guild.
-
-* `ct!ban` Ban a user from the server/guild.
-
-* `ct!restart` completely restart the bot
-
-* `ct!appeal` request a ban appeal
-
-* `ct!edit` edit a suggestion
-
-* `ct!suggest` submit a suggestion
-
-* `ct!info` Information about the server
+# Commands
+- `help [command]` - lists commands and usage.
+- `lockdown` - mass updates channel overwrites to deny everything perms to send.
+- `unlock` - undoes the actions of `lockdown`.
+- `unban` - unbans a user from the server.
+- `unmute` - unmutes a user.
+- `kick` - kicks a user from the server.
+- `ban` - bans a user from the server.
+- `appeal <appeal>` - requests a ban appeal.
+- `edit <id> <edited>` - edits a suggestion.
+- `suggest <suggestion>` - submits a suggestion.
+- `info` - displays information about the server.
